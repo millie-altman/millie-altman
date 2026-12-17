@@ -37,7 +37,7 @@ The live education, research and career platform I built and run.
 
 | Area | Repository | What's inside |
 |---|---|---|
-| AI security | [agentic-ai-security](https://github.com/millie-altman/agentic-ai-security) | Prompt injection research, governance templates and a read-only MCP server prototype |
+| AI security | [agentic-ai-security](https://github.com/millie-altman/agentic-ai-security) | Prompt injection research, governance templates and an in-progress MCP server |
 | Threat intelligence | [threat-intelligence-portfolio](https://github.com/millie-altman/threat-intelligence-portfolio) | Finished reports, threat actor profiles, malware analysis and architecture reviews |
 | Tooling | [python-security-tools](https://github.com/millie-altman/python-security-tools) | Phishing URL, email header and IP reputation scripts |
 | Apps | [path-lens](https://github.com/millie-altman/path-lens) | Job search workspace that checks your resume against a posting and needs your approval before it sends anything |
