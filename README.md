@@ -1,5 +1,10 @@
 # Millie Altman
 
+![Security+](https://img.shields.io/badge/CompTIA-Security%2B-9B804E?style=flat-square)
+![CySA+](https://img.shields.io/badge/CySA%2B-In%20Progress-9B804E?style=flat-square)
+![CTI](https://img.shields.io/badge/Focus-Threat%20Intelligence-30343B?style=flat-square)
+![AI Security](https://img.shields.io/badge/Focus-Agentic%20AI%20Security-30343B?style=flat-square)
+
 **Threat intelligence and agentic AI security.** I research how attackers work, build tools that put that research to use, and test how AI systems hold up.
 
 B.S. Cybersecurity (3.95 GPA) · CompTIA Security+ · CySA+ in progress · Founder of [Cyber Grad Chronicles](https://cybergradchronicles.com)
